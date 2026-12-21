@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { nav, SMART_URL } from "@/lib/content";
+import { nav, NEXUS_URL } from "@/lib/content";
 
 export default function Header({ logo }: { logo: React.ReactNode }) {
   const pathname = usePathname();
@@ -63,8 +63,8 @@ export default function Header({ logo }: { logo: React.ReactNode }) {
               </Link>
             );
           })}
-          <a href={SMART_URL} className="btn btn-orange chamfer ml-4 !px-6 !py-3">
-            SMART
+          <a href={NEXUS_URL} className="btn btn-orange chamfer ml-4 !px-6 !py-3">
+            NEXUS
           </a>
         </nav>
 
@@ -108,8 +108,8 @@ export default function Header({ logo }: { logo: React.ReactNode }) {
                 </li>
               ))}
             </ul>
-            <a href={SMART_URL} className="btn btn-orange chamfer mt-5 w-full">
-              SMART
+            <a href={NEXUS_URL} className="btn btn-orange chamfer mt-5 w-full">
+              NEXUS
             </a>
           </motion.nav>
         )}
