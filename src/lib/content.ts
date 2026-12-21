@@ -4,6 +4,10 @@
 export const SMART_URL =
   process.env.NEXT_PUBLIC_SMART_URL ?? "https://moza.mx/smart/public/login";
 
+// Botón principal del header (antes SMART). Los links viejos /smart siguen redirigiendo.
+export const NEXUS_URL =
+  process.env.NEXT_PUBLIC_NEXUS_URL ?? "https://nexus.moza.mx";
+
 export const site = {
   name: "MOZA",
   legalName: "MOZA Construcciones y Servicios Telefónicos",
